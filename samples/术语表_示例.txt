@@ -1,0 +1,13 @@
+# 术语表示例：一行一个词，# 开头是注释，空行忽略
+# 用法：python scripts\transcribe.py 录音.mp3 --glossary samples\术语表_示例.txt
+心悸
+心电图
+窦性心律不齐
+室性早搏
+多态
+闭包
+算子调度
+ctransformers
+钙钛矿
+拓扑绝缘体
+液氦

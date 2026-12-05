@@ -1,0 +1,17 @@
+# 语音合成（云端，免账号）
+edge-tts>=7.0
+
+# 语音识别
+faster-whisper>=1.1
+# 注意：av 必须 <19。faster-whisper 1.2.x 调用 av.open(metadata_errors=...)，
+# PyAV 19 已移除该参数，装了最新版会在转写时报 TypeError。
+av<19
+
+# 音频采集与播放
+sounddevice>=0.4
+numpy
+
+# 繁简转换（仅 --simplify 和准确率统计需要）
+zhconv
+
+# 命令行里调 Windows SAPI 做离线兜底（用系统自带 powershell，无需额外包）

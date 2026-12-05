@@ -1,0 +1,10 @@
+# 模型文件很大，不入库；用 scripts/fetch_model.py 下载
+models/
+# 运行时产物：录音、临时 wav、日志
+runtime/
+# Python 缓存
+__pycache__/
+*.pyc
+# 生成的音频（样本目录里的少量演示文件除外）
+samples/*.wav
+verification/*.wav

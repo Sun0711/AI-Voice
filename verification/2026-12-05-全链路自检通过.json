@@ -1,0 +1,32 @@
+{
+  "truth": "你好，我是你的语音助手，现在做一次自我检测，请听到这句话之后继续。",
+  "time": "2026-12-05 08:13:12",
+  "tts": {
+    "ok": true,
+    "file": "D:\\AI-Voice\\samples\\自检_合成.mp3",
+    "engine": "edge-cloud",
+    "duration_s": 7.54,
+    "kb": 44.2,
+    "synth_ms": 52683,
+    "chars_per_s": 4.38
+  },
+  "asr": {
+    "ok": true,
+    "hyp": "你好,我是你的語音助手。現在做一次自我檢測,請聽到這句話之後繼續。",
+    "truth": "你好，我是你的语音助手，现在做一次自我检测，请听到这句话之后继续。",
+    "acc": 1.0,
+    "asr_s": 1.61,
+    "rtf": 0.214,
+    "model": "small/cpu/int8"
+  },
+  "loopback": {
+    "ok": true,
+    "device": "[1] 麦克风阵列 (Realtek(R) Audio)",
+    "rec_seconds": 8.81,
+    "rec_peak": 0.1279,
+    "rec_rms_dbfs": -38.2,
+    "hyp": "你好 我是你的語音助手現在做一次自我檢測請聽到這句話之後繼續",
+    "acc": 1.0,
+    "wav": "D:\\AI-Voice\\runtime\\循环录音.wav"
+  }
+}
